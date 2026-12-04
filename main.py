@@ -75,6 +75,11 @@ def star_respawn():
     star_rect.x = random.randint(0, width - star_rect.width)
     star_rect.y = random.randint(200, 350)
 
+# Speed icon
+lightning = pygame.image.load("lightning.png").convert_alpha()
+lightning = pygame.transform.scale(lightning, (35, 35))
+lightning_rect = lightning.get_rect(center=(210, 45))
+
 class Ball:
 
     def __init__(self, x_pos, y_pos, radius, color, mass,
@@ -277,6 +282,8 @@ async def main():
 
             if star_active:
                 screen.blit(star, star_rect)
+            else:
+                screen.blit(lightning, lightning_rect)
 
             ball1.draw()
 
