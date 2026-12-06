@@ -1,5 +1,8 @@
-🦔 HAVEN HedgeHop BOUNCE BACK 🦔
+🦔 HAVEN HedgeHop: BOUNCE BACK 🦔
 
-Cup pong-inspired game for Haven (theme: bounce back) --> goal: to bounce the hedgehog as many times as possible before bouncing into the cup!
-You control the trampoline by using arrow keys to move Daven (the hedgehog). Daven BOUNCES off the trampoline and BOUNCES BACK after hitting the walls!
-You lose when Daven falls off the trampoline OR off the screen and win when Daven is in the cup :D
+A cup pong-inspired game for Haven (theme: Bounce Back)!
+The goal is to bounce Daven the hedgehog as many times as possible before landing him in the cup! Use the arrow keys to move the trampoline and keep Daven bouncing. Daven BOUNCES off the trampoline and BOUNCES BACK whenever he hits the walls!
+
+⭐ Collect stars along the way for a SPEED BOOST to make Daven bounce even faster! You lose if Daven misses the trampoline or falls off the screen, and you win when Daven lands in the cup! :D
+
+How many times can you BOUNCE BACK?
